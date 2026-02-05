@@ -1,6 +1,6 @@
 {
   "name": "tinky-spinner",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A React CLI spinner component library with 100+ animated spinner types, customizable labels, and theme support.",
   "keywords": [
     "react",
